@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>casino-pfc</title>
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body>
+    <div class="nav">
+      <div class="solde">
+        <h2 class="solde_text ">Solde Total: <span class="mut_data" id="montanT">2000F</span></h2>
+      </div>
+      <div class="nav_title">
+        <p class="nav_title_p">Casino PFC</p>
+      </div>
+    </div>
+    <section class="container">
+      <div class="grid-items item1">
+        <h3>Fais ton choix entre Pierre (👊), Papier (✋) et Ciseaux (✌)</h3>
+        <div class="jeux_container" id="section1">
+          <div class="btn_container active" >
+              <button class="btn btn-choix choix0">👊</button>
+              <button class="btn btn-choix choix1">✋</button>
+              <button class="btn btn-choix choix2">✌</button>
+          </div>
+          <div class="montant_mise" >
+                <h3 class="misee">Mise: <span class="mut_data" id="misee">200F</span></h3>
+                <button id="Mise_btn">Modifier Mise</button>
+          </div>
+        </div>
+        <div class="resultat hidden" id="section2">
+        </div>
+      </div>
+      <div class="grid-items item2">
+        <h3 class="grid-items-title">Score: <span class="mut_data" id="score">0</span></h3>
+        <h3 class="grid-items-title">Niveau: <span class="mut_data" id="niveau">Très Bas</span></h3>
+        <h3 class="grid-items-title">Series: <span class="mut_data" id="serie"></span></h3>
+      </div>
+      <div class="grid-items item3">
+        <div class="grid-items3-title-container">
+          <h3 class="grid-items-title sts">Stats</h3>
+        </div>
+      </div>
+    </section>
+    <section class="footer">
+      <div class="footer-cpr">
+        <p>@Ratel-2026</p>
+      </div>
+    </section>
+  </body>
+</html>

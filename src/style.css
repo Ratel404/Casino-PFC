@@ -1,0 +1,250 @@
+:root {
+  --text: #9ca3af;
+  --text-h: #f3f4f6;
+  --bg: #16171d;
+  --border: #2e303a;
+  --code-bg: #1f2028;
+  --accent: #c084fc;
+  --fucha: oklch(90.3% 0.076 319.62);
+  --fucha2: oklch(88.2% 0.059 254.128);
+  --accent-bg: rgba(192, 132, 252, 0.15);
+  --accent-border: rgba(192, 132, 252, 0.5);
+  --social-bg: rgba(47, 48, 58, 0.5);
+  --shadow:
+      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  background: var(--bg);
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color: var(--text);
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.hidden{
+  opacity: 0;
+  visibility: hidden;
+  width: 0;
+  height: 0;
+}
+
+.active{
+  opacity: 1;
+  visibility: visible;
+}
+
+.victoire{
+  color: green;
+  font-size: 2em;
+  margin-bottom: 0;
+  margin-top: 10px;
+}
+.defaite{
+  color: red;
+  font-size: 2em;
+  margin-bottom: 0;
+  margin-top: 10px;
+}
+.null{
+  color: yellow;
+  font-size: 2em;
+  margin-bottom: 0;
+  margin-top: 10px;
+}
+
+.btn{
+  background-color: var(--fucha2);
+  border-radius: 8px;
+}
+
+.continuer{
+
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+.grid-items-title.sts{
+  font-size: 1.5em;
+}
+.item3{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h3.grid-items-title.sts{
+  margin-top: 8px;
+  margin-bottom: 10px;
+  color: var(--fucha2);
+}
+
+h4{
+  font-family: var(--mono);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+.nav{
+  width: 1295px;
+  height: 30px;
+  margin: 20px 30px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.solde{}
+
+.btn_container{
+  display: flex;
+  margin-top: 10px;
+  justify-content: space-evenly;
+}
+.btn-choix{
+  width: 100px;
+  height: 100px;
+  border-radius: 8px;
+  background-color: azure;
+  font-size: 3em;
+  margin-right: 0.5em;
+  transition: background-color 1s , transform 0.5s ease;
+}
+
+#Mise_btn{
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background-color:  #2a2c36;
+  padding: 3px;
+  height: 1.9em;
+  font-size: 0.8em;
+  color: rgba(240, 248, 255, 0.644);
+  margin: 0, auto;
+  transition: background-color 0.4s ease;
+}
+
+#Mise_btn:hover{
+  background-color:#494d5e ;
+}
+
+.misee{
+  margin: 0 auto;
+}
+
+.resultat{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.continuer{
+  font-size: 1.5em;
+  font-weight: 200;
+  width: 165px;
+  height: 1.5em;
+  transition: transform 0.2s ease , background-color 1s;
+}
+
+.continuer:hover{
+    transform: scale(1.08,1.08);
+    background-color:rgba(208, 247, 247, 0.945) ;
+}
+
+.btn-choix:hover{
+  background-color: rgba(240, 255, 255, 0.877);
+  transform: scale(1.2,1.2);
+}
+
+.Leschoix{
+  display: flex;
+  padding-top: 0;
+  padding-bottom: 0;
+  justify-content: center;
+  gap: 25px;
+}
+
+.joueur_choix,.bot_choix{
+  font-size: 3em;
+}
+
+.mut_data{
+  font-family: Andale Mono, monospace;
+  color: oklch(86.9% 0.005 56.366);
+}
+
+.item1{
+  grid-area: centre;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+
+}
+.item2{grid-area: score;}
+.item3{grid-area: stats;}
+.grid-items{
+  border:  0.5px solid var(--border) ;
+  border-radius: 6px;
+}
+
+.item2,.item3 {
+  padding-left: 15px;
+}
+.grid-items-title{
+    color: var(--fucha);
+}
+
+.nav_title_p{
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background-color:  #2a2c36;
+  padding: 3px;
+  transition: background-color 0.4s ease;
+}
+.nav_title_p:hover{
+  background-color: #494d5e ;
+}
+
+.montant_mise{
+  display: flex;
+  gap: 20px;
+}
+
+.jeux_container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+}
+.container{
+  width: 1126px;
+  display: grid;
+  max-width: 100%;
+  height: 600px;
+  margin: 0 auto;
+  margin-top: 30px;
+  border: 0.8px solid var(--border);
+  border-radius: 5px;
+  grid-template-areas:
+             'centre centre'
+             'centre centre'
+             'score stats';
+}
+
+
+.footer-cpr{
+  display: flex;
+  justify-content: center;
+}
